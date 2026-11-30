@@ -6,7 +6,7 @@
 ---
 
 ### Identity
-I am a Grade 10 student specializing in the intersection of **Information Technology** and **Mechanical Engineering**. I prioritize a project-based approach, transforming theoretical concepts into functional, practical solutions. My focus is on learning through execution rather than observation.
+I am a high school student specializing in the intersection of **Information Technology** and **Mechanical Engineering**. I prioritize a project-based approach, transforming theoretical concepts into functional, practical solutions. My focus is on learning through execution rather than observation.
 
 ### Focus & Workflow
 * **Methodology:** Execution over perfection; learning by doing.
